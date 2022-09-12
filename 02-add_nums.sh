@@ -20,4 +20,5 @@ read height
 
 totalpxl=$(( width*height ))
 
+
 echo "The total pixels are $totalpxl"
