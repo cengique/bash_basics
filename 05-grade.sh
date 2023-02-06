@@ -4,7 +4,7 @@
 echo "What did you get in the first ITEC 3860 test?"
 echo "Please give a numeric answer"
 read grade
-echo "94"
+echo "97"
 echo "You got an A. Nice."
 
 
