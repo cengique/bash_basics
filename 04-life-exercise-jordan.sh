@@ -1,3 +1,5 @@
+#This is the change I made to the file
+
 echo "What time is it? (XX:XX without the colon)"
 read time
 
