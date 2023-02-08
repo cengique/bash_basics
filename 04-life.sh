@@ -14,3 +14,8 @@ fi
 
 # exercise: write a script that prints whether it is 
 # morning or not
+if [[ $(date +%h) -lt 11 ]]; then
+   echo "It's morning! :)"
+else
+   echo "It's not morning. :("
+fi
