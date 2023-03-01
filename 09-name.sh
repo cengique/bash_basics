@@ -5,7 +5,7 @@
 servers="twitter.com soundcloud.com jdsports.com rue21.com"
 
 for server in $servers; do
-    ping $server
+    tracert $server
     echo "----------------------------"
 done
 
