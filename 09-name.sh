@@ -2,10 +2,10 @@
 
 # look up ip addresses of various search engines
 
-servers="yahoo.com google.com dogpile.com wolframalpha.com"
+servers="twitter.com soundcloud.com jdsports.com rue21.com"
 
 for server in $servers; do
-    nslookup $server
+    tracert $server
     echo "----------------------------"
 done
 
