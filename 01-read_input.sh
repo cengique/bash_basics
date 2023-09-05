@@ -12,6 +12,10 @@ echo 'Your name was stored in $name'
 echo "Please enter a filename:"
 read filename
 
-# Create an empty file with the provided filename
+
+
+
+
+# Create an empty file with the provided filename, adding more spacing as my difference!
 echo "File '$filename' has been created."
 
