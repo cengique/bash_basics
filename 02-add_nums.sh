@@ -13,3 +13,11 @@ echo "The sum is $sum"
 
 # exercise: ask the user for the width and height and present total
 # number of pixels
+echo "Enter your first number"
+read width
+echo "Enter your second number"
+read height
+
+total_pixels=$((width * height))
+
+echo "The total number of pixels is $total_pixels"
