@@ -10,3 +10,8 @@ echo 'Your name was stored in $name'
 
 # exercise: write a script that asks the user for a 
 # filename and create an empty file named after it
+
+echo "Provide a name for a new file:"
+read newfile
+touch $newfile.txt
+echo "$newfile.txt created"
