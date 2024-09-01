@@ -1,16 +1,22 @@
 #!/bin/sh
 
-echo "You are happy?"
+<<<<<<< HEAD
+echo "Is today the weekend? (yes/no)"
+=======
+echo "Is today the not weekend? (yes/no)"
+>>>>>>> parallel
 read answer
 
 if [ "$answer" = "yes" ]; then
-   echo "Smile :)"
+   echo "You are correct :)"
 else
-   echo "Still Smile :)"
+   echo "You are not correct :("
 fi
+
 
 # here are the other string comparison operators
 # != , -n (not an empty string) , -z (an empty string)
 
 # exercise: write a script that prints whether today is
 # the weekend or not
+
